@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">My Portfolio</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="personal-info.html">Personal Info</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="cv.html" class="active">CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-container cv-container">
+        
+        <div class="cv-header">
+            <div class="cv-title-area">
+                <h1>Curriculum Vitae</h1>
+                <p>Professional Experience & Qualifications</p>
+            </div>
+            <a download="AngelTapiaCV.pdf" href="CV.pdf" class="btn btn-primary download-btn">
+                <i class="fa-solid fa-download"></i> Download PDF
+            </a>
+        </div>
+
+        <div class="cv-content-wrapper">
+            
+            <section class="cv-card dark-contact-card">
+                <h2>Angel Tapia</h2>
+                <div class="contact-info-grid">
+                    <div class="contact-item">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>tapialedesmaah@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+52 (55)74825340</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Mexico City, Mexico</span>
+                    </div>
+                    <!--
+                    <div class="contact-item">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>www.angeltapia.com</span>
+                    </div>
+                    -->
+                </div>
+            </section>
+
+            <section class="cv-card">
+                <h3 class="cv-section-title">Professional Summary</h3>
+                <p class="cv-text">Engineering student with a strong focus on low-level programming, web and software development. Passionate about technology and solutions to complex problems.</p>
+            </section>
+
+            <section class="cv-card">
+                <h3 class="cv-section-title"><i class="fa-solid fa-briefcase"></i> Professional & Project Experience</h3>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>AI Diabetes predictor</h4>
+                            <p class="timeline-meta">Academic Project • 2025</p>
+                            <p class="cv-text">Designed and implemented a Python-based web application for diabetes prediction using scikit-learn, built as a collaborative project between students from UNAM and PUCE.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Database design and implementation</h4>
+                            <p class="timeline-meta">Academic • 2025</p>
+                            <p class="cv-text">Designed and implemented a database for a sports club using MSSQL. Utilized ER Studio and DIA to develop diagrams and data structures, and configured the database, user roles, business rules, and constraints.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Frontend E-Commerce webpage with API integration</h4>
+                            <p class="timeline-meta">Web Development Project • 2025</p>
+                            <p class="cv-text">Developed the frontend for an e-commerce simulation. Created a mock backend server using a JSON file and implemented JavaScript to handle asynchronous REST API requests (GET and POST) for dynamic data rendering.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cv-card">
+                <h3 class="cv-section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                
+                <div class="timeline">
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Engineering Degree (Computer Engineering)</h4>
+                            <p class="timeline-meta">Universidad Nacional Autónoma de México (UNAM) • Present</p>
+                            <p class="cv-text">Facultad de Ingeniería. Focus on software engineering, algorithms, low-level architecture, databases, and datamining.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Frontend Program</h4>
+                            <p class="timeline-meta">Oracle Next Education (ONE) • 2024</p>
+                            <p class="cv-text">ONE. Front end certification from Alura LATAM, web development using HTML, CSS, JS and REACT</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cv-card">
+                <h3 class="cv-section-title">Technical Skills</h3>
+                
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h4>Programming Languages</h4>
+                        <div class="tags-container gray-tags">
+                            <span class="tag">C / C++</span>
+                            <span class="tag">HTML / CSS / JS / REACT</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">MSSQL / SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Systems & Tools</h4>
+                        <div class="tags-container gray-tags">
+                            <span class="tag">Linux</span>
+                            <span class="tag">Git / Github</span>
+                            <span class="tag">MATLAB</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cv-card split-section">
+                <div class="half-section">
+                    <h3 class="cv-section-title"><i class="fa-solid fa-language"></i> Languages</h3>
+                    <div class="languages-list">
+                        <div class="lang-item">
+                            <span class="lang-name">Spanish</span>
+                            <span class="lang-level">Native</span>
+                        </div>
+                        <div class="lang-item">
+                            <span class="lang-name">English</span>
+                            <span class="lang-level">B2 Upper Intermediate</span>
+                        </div>
+                        <div class="lang-item">
+                            <span class="lang-name">Japanese</span>
+                            <span class="lang-level">Basic (Learning)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="half-section">
+                    <h3 class="cv-section-title"><i class="fa-solid fa-star"></i> Hobbies & Interests</h3>
+                    <div class="hobbies-grid">
+                        <div class="hobby-item">
+                            <i class="fa-solid fa-dumbbell"></i>
+                            <span>GYM and sports training</span>
+                        </div>
+                        <div class="hobby-item">
+                            <i class="fa-solid fa-guitar"></i>
+                            <span>Guitar (Regional Mexican) and piano</span>
+                        </div>
+                        <div class="hobby-item">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>Technical Minecraft (Redstone and automation)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portfolio by Angel Tapia. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
